@@ -1,4 +1,5 @@
 # AUTARCH: Autopoietic Teleological Architecture
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24984704.svg)](https://doi.org/10.5281/zenodo.24984704)
 
 **A Viable System Model implementation for autonomous cybernetic agents.**
 
@@ -85,6 +86,23 @@ The answer draws from biology (homeostasis), management science (VSM), and neuro
 - Honeypot components should only run in isolated environments
 - Constitutional layer prevents self-modification but does not prevent misuse by operators
 - ~800MB footprint fits edge devices but limits model size
+
+## Citation
+
+If you use this work, please cite:
+
+> Sopyan, A. (2026). *AUTARCH: An Autopoietic Teleological Architecture Implementing the Viable System Model for Autonomous Cybernetic Agents*. Zenodo. https://doi.org/10.5281/zenodo.24984704
+
+```bibtex
+@article{sopyan2026autarch,
+  title     = {AUTARCH: An Autopoietic Teleological Architecture Implementing the Viable System Model for Autonomous Cybernetic Agents},
+  author    = {Sopyan, Adiguna},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24984704},
+  url       = {https://doi.org/10.5281/zenodo.24984704}
+}
+```
 
 ## License
 
