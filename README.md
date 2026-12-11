@@ -111,3 +111,34 @@ MIT - use it, study it, build on it.
 ---
 
 *Originally developed as part of the UMBRA sovereign AI research project by Adiguna Sopyan.*
+
+
+---
+
+## Publication
+
+This architecture is described in a peer-reviewable, permanently archived paper:
+
+**AUTARCH: An Autopoietic Teleological Architecture Implementing the Viable System Model for Autonomous Cybernetic Agents**
+DOI: [10.5281/zenodo.24984704](https://doi.org/10.5281/zenodo.24984704)
+
+### Related work by the same author
+
+| Work | DOI |
+|---|---|
+| NSHE: Sovereign Cognitive Entity - Proof of Existence | [10.5281/zenodo.23200580](https://doi.org/10.5281/zenodo.23200580) |
+| Binary Stigmergy: Coordinating Distributed Agents with a Single Byte | [10.5281/zenodo.24974458](https://doi.org/10.5281/zenodo.24974458) |
+| The Sovereign AI Illusion: Infrastructure vs Epistemic Sovereignty | [10.5281/zenodo.25034649](https://doi.org/10.5281/zenodo.25034649) |
+| ARTEX Framework: Post-Mortem & Defensive Architecture | [10.5281/zenodo.25039616](https://doi.org/10.5281/zenodo.25039616) |
+| Binary Stigmergy vs Apache Kafka: Measured Coordination Latency | [10.5281/zenodo.25082100](https://doi.org/10.5281/zenodo.25082100) |
+
+## Author
+
+**Adiguna Sopyan** - Independent Researcher
+ORCID: [0009-0003-3542-1948](https://orcid.org/0009-0003-3542-1948)
+
+## Scope
+
+This repository contains the open reference description of the architecture.
+Production implementation, platform tuning, and operational failure-recovery logic
+are not included.
